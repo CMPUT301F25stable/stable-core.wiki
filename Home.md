@@ -1,6 +1,6 @@
 Welcome to the stable-core wiki!
 
-October 7th, 2025\
+## October 7th, 2025
 Meeting:
 Duration: 30 minutes
 * Github Wiki
@@ -18,5 +18,13 @@ Duration: 30 minutes
 * UI Mockups: Figma
 * Diagram of where everything links up
 * OOA: CRC Cards
-* Consistent commits to Github from each person
+* Consistent commits to Github from each person\
+
+## Week Ahead Plan(Oct 13-29):
+1. Form the initial partial user stories into a backlog of the product's requirements.
+2. Estimate the size in story points, and denote its risk level (low, medium, high)
+3. Note which stories will be released for the half-way mark
+4. Design a layout of the user interface and major dialogs
+5. transitions between different stats of the user interface
+6. Create CRC Cards based on the classes we will be using
 
