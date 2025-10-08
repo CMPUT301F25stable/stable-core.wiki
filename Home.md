@@ -1,4 +1,4 @@
-Welcome to the stable-core wiki!
+Welcome to the stable-core wiki!\n
 
 October 7th, 2025
 Meeting:
