@@ -2,8 +2,12 @@
 
 ## Organizer
 * US 02.01.04 As an organizer, I want to set a registration period.
+* As an organizer I want to view the list of entrants who joined my event waiting list
+* US 02.01.04 As an organizer, I want to set a registration period.
 * US 02.05.01 As an organizer I want to send a notification to chosen entrants to sign up for events.
 * US 02.05.02 As an organizer I want to set the system to sample a specified number of attendees to register for the event.
+* US 02.05.03 As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation.
+* US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event.
 ## User
 - US 01.01.01 As an entrant, I want to join the waiting list for a specific event
 - US 01.01.02 As an entrant, I want to leave the waiting list for a specific event
