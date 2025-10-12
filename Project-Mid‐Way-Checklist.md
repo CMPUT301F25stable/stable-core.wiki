@@ -3,3 +3,17 @@
 ## Organizer
 US 02.01.04 As an organizer, I want to set a registration period.
 ## User
+US 01.01.01 As an entrant, I want to join the waiting list for a specific event
+US 01.01.02 As an entrant, I want to leave the waiting list for a specific event
+US 01.01.03 As an entrant, I want to be able to see a list of events that I can join the waiting list for.
+US 01.02.01 As an entrant, I want to provide my personal information such as name, email and optional phone number in the app
+US 01.02.02 As an entrant I want to update information such as name, email and contact information on my profile
+US 01.02.04 As an entrant, I want to delete my profile if I no longer wish to use the app.
+US 01.04.01 As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery)
+US 01.04.02 As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery)
+US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event.
+US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event.
+US 01.05.04 As an entrant, I want to know how many total entrants are on the waiting list for an event.
+US 01.05.05 As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process.
+US 01.06.01 As an entrant I want to view event details within the app by scanning the promotional QR code.
+US 01.06.02 As an entrant I want to be able to be sign up for an event by from the event details.
