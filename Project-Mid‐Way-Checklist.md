@@ -2,6 +2,8 @@
 
 ## Organizer
 US 02.01.04 As an organizer, I want to set a registration period.
+US 02.05.01 As an organizer I want to send a notification to chosen entrants to sign up for events.
+US 02.05.02 As an organizer I want to set the system to sample a specified number of attendees to register for the event.
 ## User
 - US 01.01.01 As an entrant, I want to join the waiting list for a specific event
 - US 01.01.02 As an entrant, I want to leave the waiting list for a specific event
