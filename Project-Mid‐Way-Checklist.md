@@ -3,8 +3,8 @@
 ## Organizer
 US 02.01.04 As an organizer, I want to set a registration period.
 ## User
-US 01.01.01 As an entrant, I want to join the waiting list for a specific event
-US 01.01.02 As an entrant, I want to leave the waiting list for a specific event
+- US 01.01.01 As an entrant, I want to join the waiting list for a specific event
+- US 01.01.02 As an entrant, I want to leave the waiting list for a specific event
 US 01.01.03 As an entrant, I want to be able to see a list of events that I can join the waiting list for.
 US 01.02.01 As an entrant, I want to provide my personal information such as name, email and optional phone number in the app
 US 01.02.02 As an entrant I want to update information such as name, email and contact information on my profile
