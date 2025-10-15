@@ -28,3 +28,13 @@ Duration: 30 minutes
 5. transitions between different stats of the user interface
 6. Create CRC Cards based on the classes we will be using
 
+## October 14th, 2025
+Meeting:
+Duration: 30 minutes
+* Talk about CRC & UI Mockup progress
+* Can generate UUID for a device in Android Studio
+* 
+
+## Week Ahead Plan(Oct 21-29):
+1. Submit project part 2
+2. 
