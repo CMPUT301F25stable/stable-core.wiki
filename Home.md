@@ -33,8 +33,9 @@ Meeting:
 Duration: 30 minutes
 * Talk about CRC & UI Mockup progress
 * Can generate UUID for a device in Android Studio
-* 
+* Time management is important
+* Create a branch for feature/user story you're working on
 
 ## Week Ahead Plan(Oct 21-29):
 1. Submit project part 2
-2. 
+2. Start working on project part 3
