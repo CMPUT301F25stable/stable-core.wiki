@@ -14,7 +14,6 @@
 - US 01.01.03 As an entrant, I want to be able to see a list of events that I can join the waiting list for.
 - US 01.02.01 As an entrant, I want to provide my personal information such as name, email and optional phone number in the app
 - US 01.02.02 As an entrant I want to update information such as name, email and contact information on my profile
-- US 01.02.04 As an entrant, I want to delete my profile if I no longer wish to use the app.
 - US 01.04.01 As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery)
 - US 01.04.02 As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery)
 - US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event.
