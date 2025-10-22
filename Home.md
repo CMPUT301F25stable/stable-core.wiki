@@ -39,3 +39,9 @@ Duration: 30 minutes
 ## Week Ahead Plan(Oct 21-29):
 1. Submit project part 2
 2. Start working on project part 3
+
+## Meeting Notes (Oct 21)
+1. Make sure to have FireBase by next week
+2. Having 1 TA Meeting & 1 Group Meeting
+3. Issues / 46 Need to be done by Project Part 3
+4. If there is conflict, bring it up in the next meeting
