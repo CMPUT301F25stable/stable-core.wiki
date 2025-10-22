@@ -1,5 +1,4 @@
 ## Admin
-* 
 ## Organizer
 * US 02.01.04 As an organizer, I want to set a registration period.
 * US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list
