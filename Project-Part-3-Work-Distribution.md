@@ -2,7 +2,7 @@
 
 **Jensen:**
 \
-**John:**
+**John:** Updated wiki, worked on OrganizerPanel
 \
 **Andrew:**
 \
