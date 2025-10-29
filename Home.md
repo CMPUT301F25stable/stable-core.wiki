@@ -15,3 +15,6 @@
 
 ## Project Part 3 Deliverables:
 - [Work Distribution](Project-Part-3-Work-Distribution)
+- [Product Backlog](Project-Part-3-Product-Backlog)
+- [Object-Oriented Analysis (UML Diagram)](Project-Part-3-UML-Diagram)
+- [User Interface Mockups and Storyboard Sequences](Project-Part-3-User-Interface-Mockups-and-Storyboard-Sequences)
