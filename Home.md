@@ -54,3 +54,4 @@ Duration: 30 minutes
 4. Notifications only happen in the App
 5. Make sure to commit onto Github 
 6. Tip: Leave admin until the end
+7. Clean up the wiki
