@@ -45,3 +45,12 @@ Duration: 30 minutes
 2. Having 1 TA Meeting & 1 Group Meeting
 3. Issues / 46 Need to be done by Project Part 3
 4. If there is conflict, bring it up in the next meeting
+
+
+## Meeting Notes (Oct 28)
+1. UI mockups and Storyboard are separate
+2. CRC Database class is missing (Make sure to have to have that for project part 3)
+3. Small demos every TA meeting. (Whats working, what's not working)
+4. Notifications only happen in the App
+5. Make sure to commit onto Github 
+6. Tip: Leave admin until the end
