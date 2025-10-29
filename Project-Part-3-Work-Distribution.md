@@ -2,7 +2,7 @@
 
 **Jensen:**
 \
-**John:** Updated wiki, worked on OrganizerPanel
+**John:** Updated wiki, worked on OrganizerPanel, taskBar
 \
 **Andrew:**
 \
