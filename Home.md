@@ -18,3 +18,4 @@
 - [Product Backlog](Project-Part-3-Product-Backlog)
 - [Object-Oriented Analysis (UML Diagram)](Project-Part-3-UML-Diagram)
 - [User Interface Mockups and Storyboard Sequences](Project-Part-3-User-Interface-Mockups-and-Storyboard-Sequences)
+- [Sprint Planning](Project-Part-3-Sprint-Planning)
