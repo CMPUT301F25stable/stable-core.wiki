@@ -5,6 +5,6 @@ October 26th, 2025 - November 2nd, 2025
 | Ben | - US01.06.01 <br> - US01.06.02 |  |
 | Dariush | - US01.02.01 <br> - US01.02.02 |  |
 | Harjot | - US01.01.01 <br> - US01.01.02 <br> - US01.01.03 | |
-|  |  |  |
+| Jensen | -US01.02.03 <br> - US01.05.01 <br> - US01.05.02 <br> - US01.05.03 <br> - US01.05.05 |  |
 |  |  |  |
 |  |  |  |
