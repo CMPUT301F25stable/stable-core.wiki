@@ -4,7 +4,7 @@ October 26th, 2025 - November 2nd, 2025
 | John | - US02.01.04 <br> - US02.02.01 <br> - US02.03.01 |  |
 | Ben | - US01.06.01 <br> - US01.06.02 |  |
 | Dariush | - US01.02.01 <br> - US01.02.02 |  |
-| Harjot | - US01.01.01 <br> - US01.01.02 <br> US01.01.03 | |
+| Harjot | - US01.01.01 <br> - US01.01.02 <br> - US01.01.03 | |
 |  |  |  |
 |  |  |  |
 |  |  |  |
