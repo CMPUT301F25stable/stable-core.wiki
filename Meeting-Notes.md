@@ -53,3 +53,21 @@ Duration: 30 minutes
 5. Make sure to commit onto Github 
 6. Tip: Leave admin until the end
 7. Clean up the wiki
+
+
+#Meeting Notes (November 4th 5PM ⇒ 5:25PM)
+    - adress feeback from previous parts 
+    - List coding conventions on wiki
+    - should have description of for all classes, and methods
+    - List design patterns in the class that you are using them in
+    - if a class has a bug, add a small comment
+    - create mock data 
+    - unit testing for models
+    - try to include data files for testing
+    - include details on all actions used 
+    - add notes in UML class diagrams
+    - Track github issues
+    - update figma diagram to latest app 
+    - Part 4 ⇒ Live demo of app thats less than 4 minutes 
+        - should show most of the app
+        - meetup before demo and practice the demo
