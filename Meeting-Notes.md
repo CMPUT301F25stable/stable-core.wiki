@@ -55,7 +55,7 @@ Duration: 30 minutes
 7. Clean up the wiki
 
 
-## Meeting Notes (November 4th 5PM ⇒ 5:25PM)
+## Meeting Notes (November 4th, 5PM ⇒ 5:25PM)
 1. adress feeback from previous parts 
 2. List coding conventions on wiki
 3. should have description of for all classes, and methods
