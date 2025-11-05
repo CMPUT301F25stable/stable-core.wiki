@@ -56,18 +56,16 @@ Duration: 30 minutes
 
 
 #Meeting Notes (November 4th 5PM ⇒ 5:25PM)
-    - adress feeback from previous parts 
-    - List coding conventions on wiki
-    - should have description of for all classes, and methods
-    - List design patterns in the class that you are using them in
-    - if a class has a bug, add a small comment
-    - create mock data 
-    - unit testing for models
-    - try to include data files for testing
-    - include details on all actions used 
-    - add notes in UML class diagrams
-    - Track github issues
-    - update figma diagram to latest app 
-    - Part 4 ⇒ Live demo of app thats less than 4 minutes 
-        - should show most of the app
-        - meetup before demo and practice the demo
+1. adress feeback from previous parts 
+2. List coding conventions on wiki
+3. should have description of for all classes, and methods
+4. List design patterns in the class that you are using them in
+5. if a class has a bug, add a small comment
+6. create mock data 
+7. unit testing for models
+8. try to include data files for testing
+9. include details on all actions used 
+10. add notes in UML class diagrams
+11. Track github issues
+12. update figma diagram to latest app 
+13. Part 4 ⇒ Live demo of app thats less than 4 minutes. should show most of the app and meetup before demo and practice the demo
