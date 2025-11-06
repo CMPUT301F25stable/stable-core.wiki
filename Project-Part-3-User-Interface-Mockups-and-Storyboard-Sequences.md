@@ -1,2 +1,3 @@
 # Story Board Screen Descriptions
-<alt="Frame 4" src="https://github.com/user-attachments/assets/4b98fa95-391f-4ee6-a47f-ffa1c2244997" />
+
+<img src="https://github.com/user-attachments/assets/84b56bb3-a5c6-414f-9385-16abec3c5344" alt="Frame 4"/>
