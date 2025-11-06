@@ -8,3 +8,9 @@ October 26th, 2025 - November 2nd, 2025
 | Jensen | - US01.02.03 <br> - US01.05.01 <br> - US01.05.02 <br> - US01.05.03 <br> - US01.05.05 |  |
 | Andrew | - US01.04.01 <br> - US01.05.01 |  |
 |  |  |  |
+
+November 2nd, 2025 - November 9th, 2025
+| Student | Plan on doing: | Finished: |
+|-----------|-----------|-----------|
+| John | - US01.07.01 | - US02.01.04 <br> - US02.02.01 <br> - US02.03.01 <br> - US01.07.01 |
+|  |  |  |
