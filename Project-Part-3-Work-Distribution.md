@@ -2,7 +2,7 @@
 
 **Jensen:**
 \
-**John:** Updated wiki, worked on OrganizerPanel, taskBar
+**John:** Updated wiki, worked on OrganizerPanel, taskBar, EventDatabase, story board screen description, creating and updating events, viewing waitlist
 \
 **Andrew:**
 \
