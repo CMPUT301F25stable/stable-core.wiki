@@ -21,3 +21,4 @@
 **Ben:**
 
 **Harjot:**
+- Updated wiki, Created EventJoinAndLeave, FilterActivity, MyAdapter. Worked on Event and User. Worked on UI mockups, UML Diagrams, and story board screen descriptions.
