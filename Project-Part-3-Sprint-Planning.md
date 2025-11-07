@@ -13,4 +13,4 @@ November 2nd, 2025 - November 9th, 2025
 | Student | Plan on doing: | Finished: |
 |-----------|-----------|-----------|
 | John | - US01.07.01 | - US02.01.04 <br> - US02.02.01 <br> - US02.03.01 <br> - US01.07.01 |
-|  |  |  |
+| Ben |  | - US01.06.01 <br> - US01.06.02 |
