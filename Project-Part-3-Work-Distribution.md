@@ -5,6 +5,7 @@
 - Created UserPanel, InfoActivity classes: History of Waitlisted and Registered Events, Accept and Decline Events, Updated Firebase based on the users actions
 - Created the classes respective UI (xml)
 - Worked on the UML Diagram
+- Display User Info After Editing/Creating User
 
 
 **John:** 
