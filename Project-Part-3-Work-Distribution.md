@@ -11,13 +11,13 @@
 
 **John:** 
 - Updated wiki, worked on OrganizerPanel, taskBar, EventDatabase, story board screen description, creating and updating events, viewing waitlist, setting a registration date as an organizer, UI mockup, identifying a user by device ID, UML diagram
-\
+
+
 **Andrew:**
-\
+
 **Dariush:**
 - Worked on EditUserInfoActivity, DBConnector, UML Diagram, UI and functionality tests for User Stories, viewing finalized lists, adding users to event waitlists in DB
-\
+
 **Ben:**
-\
+
 **Harjot:**
-- Updated wiki, Created EventJoinAndLeave, FilterActivity, MyAdapter. Worked on Event and User. Worked on UI mockups, UML Diagrams, and story board screen descriptions.
