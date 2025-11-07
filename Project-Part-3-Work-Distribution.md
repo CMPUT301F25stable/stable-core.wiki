@@ -7,6 +7,7 @@
 - Worked on the UML Diagram
 - Display User Info After Editing/Creating User
 - Create UI and normal Test classes with multiple test functions for each User Story
+- Worked on integrating the firebase into MainActivity
 
 **John:** 
 - Updated wiki, worked on OrganizerPanel, taskBar, EventDatabase, story board screen description, creating and updating events, viewing waitlist, setting a registration date as an organizer, UI mockup, identifying a user by device ID, UML diagram
