@@ -19,6 +19,9 @@
 - Worked on EditUserInfoActivity, DBConnector, UML Diagram, UI and functionality tests for User Stories, viewing finalized lists, adding users to event waitlists in DB
 
 **Ben:**
+- Created User, Organizer, Admin, Event, Waitlist, LotterySystem, and QRScanActivity
+- Implemented loading images from Firebase Storage into EventJoinAndLeave and MyAdapter
+- Worked on the QR scanning feature and UML diagram
 
 **Harjot:**
 - Updated wiki, Created EventJoinAndLeave, FilterActivity, MyAdapter. Worked on Event and User. Worked on UI mockups, UML Diagrams, and story board screen descriptions.
