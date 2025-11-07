@@ -1,7 +1,7 @@
 # Story Board Screen Descriptions
 
-<img alt="Frame 4" src="https://github.com/user-attachments/assets/b472c827-a2bb-41cb-93e1-b4a88fb36e3b" />
+<img alt="Frame 4" src="https://github.com/user-attachments/assets/2bb72971-474f-4c34-a186-0dbc3fa7ceb8" />
 
 # User Interface Mockup
 
-<img alt="Frame 5" src="https://github.com/user-attachments/assets/3d31e7cc-41d6-4ec3-b815-784f05a001e4" />
+<img alt="Frame 5" src="https://github.com/user-attachments/assets/81e625b1-336e-4aef-a6a2-41d29319a47f" />
