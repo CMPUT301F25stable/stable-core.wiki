@@ -14,6 +14,7 @@
 
 
 **Andrew:**
+- Worked on lottery notification system, and organizer system, added javadocs to each method in the program, worked on UML and Figma collaboratively,
 
 **Dariush:**
 - Worked on EditUserInfoActivity, DBConnector, UML Diagram, UI and functionality tests for User Stories, viewing finalized lists, adding users to event waitlists in DB
