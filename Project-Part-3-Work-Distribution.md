@@ -15,6 +15,7 @@
 **Andrew:**
 \
 **Dariush:**
+- Worked on EditUserInfoActivity, DBConnector, UML Diagram, UI and functionality tests for User Stories, viewing finalized lists, adding users to event waitlists in DB
 \
 **Ben:**
 \
