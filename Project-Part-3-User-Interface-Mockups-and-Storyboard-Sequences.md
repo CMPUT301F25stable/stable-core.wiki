@@ -4,4 +4,4 @@
 
 # User Interface Mockup
 
-<img alt="Frame 5" src="https://github.com/user-attachments/assets/81e625b1-336e-4aef-a6a2-41d29319a47f" />
+<img alt="Frame 5" src="https://github.com/user-attachments/assets/1e72d1a2-4b2a-4d5a-90a8-36acc146febc" />
