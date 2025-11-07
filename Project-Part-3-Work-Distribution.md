@@ -8,7 +8,7 @@
 
 
 **John:** 
-- Updated wiki, worked on OrganizerPanel, taskBar, EventDatabase, story board screen description, creating and updating events, viewing waitlist
+- Updated wiki, worked on OrganizerPanel, taskBar, EventDatabase, story board screen description, creating and updating events, viewing waitlist, setting a registration date as an organizer
 \
 **Andrew:**
 \
