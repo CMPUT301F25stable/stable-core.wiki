@@ -20,7 +20,7 @@
 
 **Ben:**
 - Created User, Organizer, Admin, Event, Waitlist, LotterySystem, and QRScanActivity classes
-- Implemented loading images from Firebase Storage into EventJoinAndLeave and MyAdapter
+- Implemented loading images from Firebase Storage into EventJoinAndLeave and MyAdapter classes
 - Worked on the QR scanning feature and UML diagram
 
 **Harjot:**
