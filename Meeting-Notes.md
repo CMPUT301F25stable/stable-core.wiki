@@ -56,7 +56,7 @@ Duration: 30 minutes
 
 
 ## Meeting Notes (November 4th, 5PM ⇒ 5:25PM)
-1. adress feeback from previous parts 
+1. address feedback from previous parts 
 2. List coding conventions on wiki
 3. should have description of for all classes, and methods
 4. List design patterns in the class that you are using them in
@@ -69,3 +69,7 @@ Duration: 30 minutes
 11. Track github issues
 12. update figma diagram to latest app 
 13. Part 4 ⇒ Live demo of app thats less than 4 minutes. should show most of the app and meetup before demo and practice the demo
+
+## November 18th
+1. Organizer shouldn't be able to join his own events
+2. 
