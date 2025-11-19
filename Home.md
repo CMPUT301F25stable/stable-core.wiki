@@ -8,6 +8,9 @@
 - Benjamin Olson: bolson13
 - Andrew Olesen: andrewolesen
 
+## Coding Convention
+- https://www.oracle.com/java/technologies/javase/codeconventions-namingconventions.html
+
 ## Project Part 2 Deliverables:
 - [Object‐Oriented Analysis (CRC Cards)](Project-Part-2-Object-Oriented-Analysis-CRC-Cards)
 - [Project Mid‐Way Checklist](Project-Part-2-Project-Mid-Way-Checklist)
