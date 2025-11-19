@@ -72,4 +72,9 @@ Duration: 30 minutes
 
 ## November 18th
 1. Organizer shouldn't be able to join his own events
-2. 
+2. Change button name for filter from 'Go Home' to 'Filter'
+3. Entrants should not be able to join after the registration end date
+4. Clicking on an event should expand event details
+5. Be more consistent with UI
+6. For presentation: Show creating an event as an organizer, joining with a QR code, the main screen, the admin page
+7. CSV -> First Name, Last Name, Email, Phone Number
