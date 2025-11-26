@@ -78,3 +78,14 @@ Duration: 30 minutes
 5. Be more consistent with UI
 6. For presentation: Show creating an event as an organizer, joining with a QR code, the main screen, the admin page
 7. CSV -> First Name, Last Name, Email, Phone Number
+
+## November 25th
+1. 3 minutes to demo the entire app
+2. You have to show the main functionality, creating an event, user joining an event.
+3. 1 minute of questions from the TA
+4. Create a backup video just in case the app doesn't work
+5. If you don't do a backup video it needs to be the app
+6. Have the app pre-compiled
+7. Practice the demo on Monday
+8. For part 4 a lot of weight of the mark is in the demo
+9. Everyone has to participate in the demo
