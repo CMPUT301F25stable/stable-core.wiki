@@ -27,5 +27,5 @@
 - [Work Distribution](Project-Part-4-Work-Distribution)
 - [Product Backlog](Project-Part-4-Product-Backlog)
 - [Object-Oriented Analysis (UML Diagram)](Project-Part-4-UML-Diagram)
-- [User Interface Mockups and Storyboard Sequences](Project-Part-4-User-Interface-Mockups-and-Storyboard-Sequences)
+- [User Interface Mockups and Storyboard Sequences](Project-Part-4-User-Interface-Mockups-and-Storyboards)
 - [Sprint Planning](Project-Part-4-Sprint-Planning)
