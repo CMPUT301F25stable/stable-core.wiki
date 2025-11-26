@@ -22,3 +22,6 @@
 - [Object-Oriented Analysis (UML Diagram)](Project-Part-3-UML-Diagram)
 - [User Interface Mockups and Storyboard Sequences](Project-Part-3-User-Interface-Mockups-and-Storyboard-Sequences)
 - [Sprint Planning](Project-Part-3-Sprint-Planning)
+
+## Project Part 4 Deliverables:
+- [Work Distribution](Project-Part-4-Work-Distribution)
