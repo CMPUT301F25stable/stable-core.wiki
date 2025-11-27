@@ -12,8 +12,8 @@
 | Student | Plan on doing: | Currently Working On: | Finished: |
 |-----------|-----------|-----------|-----------|
 | Jensen  |  | - US02.07.01 <br> - US02.07.02 <br> - US02.07.03 <br> - US01.04.03 |  |
+| John | - US02.02.03 <br> - US02.02.02 <br> - US03.04.01 <br> - US03.05.01 <br> - US03.01.01 | - US02.02.03 <br> - US02.02.02 <br> - US03.04.01 <br> - US03.05.01 <br> - US03.01.01 |
 
 ### Week of Nov 31 - Dec 2
 | Student | Plan on doing: | Currently Working On: | Finished: |
 |-----------|-----------|-----------|-----------| 
-| John | - US02.02.03 <br> - US02.02.02 <br> - US03.04.01 <br> - US03.05.01 <br> - US03.01.01 | - US02.02.03 <br> - US02.02.02 <br> - US03.04.01 <br> - US03.05.01 <br> - US03.01.01 |
