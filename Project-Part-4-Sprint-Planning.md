@@ -4,7 +4,7 @@
 | Student | Plan on doing: | Finished: |
 |-----------|-----------|-----------|
 | John | - US02.02.03 <br> - US02.02.02 <br> - US03.04.01 <br> - US03.05.01 |  |
-| Dariush | - US02.06.05  <br> - US02.04.01 |  |
+| Dariush | - US02.04.01  <br> - US02.06.05 |  |
 | Andrew  | - US02.05.01 <br> - US02.05.02 <br> - US02.05.03 |  |
 | Jensen  | - US02.07.01 <br> - US02.07.02 <br> - US02.07.03 |  |
 
@@ -13,6 +13,7 @@
 |-----------|-----------|-----------|-----------|
 | Jensen  |  | - US02.07.01 <br> - US02.07.02 <br> - US02.07.03 <br> - US01.04.03 |  |
 | John | - US02.02.03 <br> - US02.02.02 <br> - US03.04.01 <br> - US03.05.01 <br> - US03.01.01 | | - US02.02.03 <br> - US02.02.02 <br> - US03.04.01 <br> - US03.05.01 <br> - US03.01.01 |
+| Dariush | - US03.02.01 |  | - US02.04.01  <br> - US02.06.05 <br> - US03.02.01 |
 
 ### Week of Nov 31 - Dec 2
 | Student | Plan on doing: | Currently Working On: | Finished: |
