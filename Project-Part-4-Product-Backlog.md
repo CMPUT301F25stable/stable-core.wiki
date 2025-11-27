@@ -1,6 +1,6 @@
 ## User Stories Done at the Project Part 4
 **Jensen**\
-**John**\
+**John**
 - US 01.07.01
 - US 02.01.04
 - US 02.02.01
