@@ -19,4 +19,5 @@
 
 ### Week of Nov 31 - Dec 2
 | Student | Plan on doing: | Currently Working On: | Finished: |
+|-----------|-----------|-----------|-----------|
 |Andrew | | |- US02.04.02 <br> - US02.05.03 <br> - US03.08.01 <br> - US02.06.04| 
