@@ -4,3 +4,9 @@
 - Finished setting up most event parameters (title, description, location, waitlist max, start & end date, geolocation)
 - Implemented viewing events & profiles, as well as event deletion from admin panel
 - Added checks for registration date & waitlist max when joining an event
+
+**Andrew:**
+- Built functionality allowing organizers to cancel entrants who didn't sign up for their event using a cancel button in the chosen entrants interface, also allowed the organizer to manually add users from the waitlist if a user or organizer cancels
+- Implemented a sampling system that allows organizers to specify how many attendees to select from the applicant pool, along with sending a notification to the entrants
+- Created the ability for organizers to update and remove event posters
+- Developed a logging system to show all notifications sent by organizers to the admin panel
