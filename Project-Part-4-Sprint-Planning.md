@@ -8,6 +8,7 @@
 | Andrew  | - US02.05.01 <br> - US02.05.02 <br> - US02.05.03 |  |
 | Jensen  | - US02.07.01 <br> - US02.07.02 <br> - US02.07.03 |  |
 | Ben | - US02.01.01 <br> - US03.07.01 |  |
+| Harjot | - US 02.06.01 <br> - US 02.06.02 <br> - US 03.03.01 <br> - US 03.06.01 <br> - US 02.06.04 | 
 
 ### Week of Nov 24-30
 | Student | Plan on doing: | Currently Working On: | Finished: |
