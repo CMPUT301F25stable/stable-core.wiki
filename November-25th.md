@@ -1,9 +1,0 @@
-- 3 minutes to demo the entire app
-- You have to show the main functionality, creating an event, user joining an event.
-- 1 minute of questions from the TA
-- Create a backup video just in case the app doesn't work
-- If you don't do a backup video it needs to be the app
-- Have the app pre-compiled
-- Practice the demo on Monday
-- For part 4 a lot of weight of the mark is in the demo
-- Everyone has to participate in the demo
