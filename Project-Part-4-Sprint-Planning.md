@@ -17,7 +17,7 @@
 | Dariush | - US03.02.01 |  | - US02.04.01  <br> - US02.06.05 <br> - US03.02.01 |
 | Andrew  |  | - US02.04.02 <br> - US02.05.03 <br> - US03.08.01 <br> - US02.06.04 | - US02.05.01 <br> - US02.05.02 |
 | Ben |  |  | - US02.01.01 <br> - US03.07.01 |
-| Harjot | | | - US 02.06.01 <br> - US 02.06.02 <br> - US 03.03.01 <br> - US 03.06.01 <br> - US 02.06.04 | | 
+| Harjot | - US 02.06.01 <br> - US 02.06.02 <br> - US 03.03.01 <br> - US 03.06.01 <br> - US 02.06.04 | | | - US 02.06.01 <br> - US 02.06.02 <br> - US 03.03.01 |
 
 ### Week of Nov 31 - Dec 2
 | Student | Plan on doing: | Currently Working On: | Finished: |
