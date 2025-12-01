@@ -1,4 +1,12 @@
 ## Worked On
+**Jensen**
+- For organizers, I implemented the ability to draw a replacement application from the pooling system when a previously selected declines, implemented the firebase part of the logs of all notifications sent to entrants by organizers,
+- Implemented notifications to almost all of the app functionality such as notifications to waitlisted, selected, chosen, and cancelled entrants.
+- Implemented a way to opt out of notifications, and created the proper UI
+- Implement the notifications for when I "lose" or "win" the lottery
+- Debugged and Tested our app throughly to see if there were any major bugs in our code.
+- Worked on UML
+
 **John:** 
 - Set up admin panel, geolocation, changing to real-time updates, viewing map as an organizer to see where your entrants joined
 - Finished setting up most event parameters (title, description, location, waitlist max, start & end date, geolocation)
