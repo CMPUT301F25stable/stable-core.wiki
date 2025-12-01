@@ -12,3 +12,9 @@
 - Developed a logging system to show all notifications sent by organizers to the admin panel
 
 **Harjot:**
+
+**Dariush:**
+- Implemented a feature that allows organizers to export a .csv file of accepted users of that event to other apps
+- Created the ability for organizers to select and upload event posters to created events
+- Implemented admins to delete users
+- Worked on UML
