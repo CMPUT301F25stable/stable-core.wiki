@@ -32,3 +32,9 @@
 - Created the ability for organizers to select and upload event posters to created events
 - Implemented admins to delete users
 - Worked on UML
+
+**Ben:**
+- Implemented event QR code downloading for organizers.
+- Implemented changing organizer permissions in the admin panel.
+- Implemented real time user updates in the taskbar for detecting changes in user permission levels.
+- Worked on the UML
