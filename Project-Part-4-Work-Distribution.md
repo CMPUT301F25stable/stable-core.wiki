@@ -18,6 +18,7 @@
 - Implemented a sampling system that allows organizers to specify how many attendees to select from the applicant pool, along with sending a notification to the entrants
 - Created the ability for organizers to update and remove event posters
 - Developed a logging system to show all notifications sent by organizers to the admin panel
+- Drew most relationships in the UML Diagram
 
 **Harjot:**
 - Set up organizer being able to view a list of chosen and cancelled entrants
