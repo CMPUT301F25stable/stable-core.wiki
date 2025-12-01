@@ -12,6 +12,11 @@
 - Developed a logging system to show all notifications sent by organizers to the admin panel
 
 **Harjot:**
+- Set up organizer being able to view a list of chosen and cancelled entrants
+- Implemented admin having the power to remove images off of events they'd like
+- Implemented admin being able to search events and profiles inside the admin panel
+- Tweaked and made UI more consistent throughout the app
+- Worked on the UI mockups
 
 **Dariush:**
 - Implemented a feature that allows organizers to export a .csv file of accepted users of that event to other apps
